@@ -1,8 +1,9 @@
 📚 **TO DO**
 
-* Database: email should primary key
+* Database: email should primary key :white_check_mark: 
 * Front-end: implement footer
-* Create Teacher
+* Create Professor :white_check_mark: 
+* Create Student :white_check_mark: 
 * View lessons from database for user
 * Create lessons as Admin/Teacher
 
