@@ -45,13 +45,10 @@ Fixed by djolf94 and NZivkovic94
 
         if( $string_role_bool_body == "true") {
             /*
-             * Here you would do all things
-             * you wanted to do in this method
+             * Here you would do all things you wanted to do in this method
              * as admin cus here we know that you are admin
+             * And then you have to return response in json format to Vue.js
              */
-            return response()->json([
-                'isAdmin' => "Jesi admin"
-            ]);
         }
         else {
             return response()->json([
@@ -60,8 +57,21 @@ Fixed by djolf94 and NZivkovic94
         }
     }
 ```
-If you want to check if someone is professor just change id_administrator to id_professor in $idObject
+*If you want to check if someone is professor just change id_administrator to id_professor in $idObject
 and change $clientRole request route to -||-/isProfessor
+
+*You have to include this in controller
+```
+
+use App\Http\Controllers\Controller;
+use GuzzleHttp\Client;
+use Psr\Http\Message\RequestInterface;
+use Psr\Http\Message\ResponseInterface;
+use Psr\Http\Message\StreamInterface;
+use Illuminate\Http\Response;
+use Illuminate\Http\Request;
+
+```
 
 Send data from Vue.js like this  (example of deleting lesson)
 ```
