@@ -15,7 +15,7 @@
 
 * ~Should check access token every time something is deleted/created in Laravel controller~ :white_check_mark:
 Fixed by djolf94 and NZivkovic94
-***
+```
     public function yourMehtod(Request $request)
     {
         $clientUser = new Client();
@@ -59,11 +59,9 @@ Fixed by djolf94 and NZivkovic94
             ]);
         }
     }
-***
+```
 Send data from Vue.js like this  (example of deleting lesson)
-
-***
-
+```
 this.$http.post('http://localhost/PVEB17_Platform_for_learning_Serbian/laravel/public/api/deleteLesson',
                     {
                         id_lesson: this.lessonId,
@@ -77,4 +75,4 @@ this.$http.post('http://localhost/PVEB17_Platform_for_learning_Serbian/laravel/p
                 ).then(response => {
                     console.log(response)
                 });
-***
+```
