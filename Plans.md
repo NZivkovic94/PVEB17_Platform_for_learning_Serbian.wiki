@@ -60,6 +60,9 @@ Fixed by djolf94 and NZivkovic94
         }
     }
 ```
+If you want to check if someone is professor just change id_administrator to id_professor in $idObject
+and change clientRole route to /api/isProfessor
+
 Send data from Vue.js like this  (example of deleting lesson)
 ```
 this.$http.post('http://localhost/PVEB17_Platform_for_learning_Serbian/laravel/public/api/deleteLesson',
