@@ -1,7 +1,7 @@
 📚 **TO DO**
 
 * ~Database: email should be primary key~ :white_check_mark: 
-* Front-end: implement footer
+* Front-end: implement footer (with author names)
 * ~Create Professor~ :white_check_mark: 
 * ~Create Student~ :white_check_mark: 
 * View lessons from database for user
