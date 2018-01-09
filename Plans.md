@@ -14,6 +14,7 @@
 🐛 **Bugs**
 
 * ~Should check access token every time something is deleted/created in Laravel controller~ :white_check_mark:
+Fixed by djolf94 with help by NZivkovic94
 ***
     public function yourMehtod(Request $request)
     {
