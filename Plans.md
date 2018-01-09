@@ -60,3 +60,19 @@ Fixed by djolf94 and NZivkovic94
         }
     }
 ***
+Send data from Vue.js like this  (example of deleting lesson)
+***
+this.$http.post('http://localhost/PVEB17_Platform_for_learning_Serbian/laravel/public/api/deleteLesson',
+                    {
+                        id_lesson: this.lessonId,
+
+                    },
+                    {
+                        headers: {
+                            'Authorization': 'Bearer ' + localStorage.getItem('token'),
+                        }
+                    }
+                ).then(response => {
+                    console.log(response)
+                });
+***
