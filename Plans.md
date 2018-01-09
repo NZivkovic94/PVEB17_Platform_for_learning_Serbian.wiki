@@ -13,4 +13,48 @@
 
 🐛 **Bugs**
 
-* Should check access token every time something is deleted/created in Laravel controller 
+* ~Should check access token every time something is deleted/created in Laravel controller~ :white_check_mark:
+
+    public function yourMehtod(Request $request)
+    {
+        $clientUser = new Client();
+        $which_user_is_this = $clientUser->request('GET', 'http://localhost/PVEB17_Platform_for_learning_Serbian/laravel/public/api/user', [
+            'headers' => [
+                'Authorization' => $request->header('Authorization')
+            ]
+        ]);
+
+        $response_body = $which_user_is_this->getBody();
+        $string_response_body = (string) $response_body;
+        $response_array = explode(",", $string_response_body);
+        $id_user_array = explode(":", $response_array[0]);
+        $id_user_int = intval($id_user_array[1]);
+
+        $idObject = [
+            'id_administrator' => $id_user_int,
+        ];
+
+        $clientRole = new Client();
+        $what_role_this_user_has = $clientRole->request('POST', 'http://localhost/PVEB17_Platform_for_learning_Serbian/laravel/public/api/isAdmin', [
+            'json' => $idObject
+        ]);
+
+        $role_bool_body = $what_role_this_user_has->getBody();
+        $string_role_bool_body = (string) $role_bool_body;
+
+        if( $string_role_bool_body == "true") {
+            /*
+             * Here you would do all things
+             * you wanted to do in this method
+             * as admin cus here we know that you are admin
+             */
+            return response()->json([
+                'isAdmin' => "Jesi admin"
+            ]);
+        }
+        else {
+            return response()->json([
+                'isAdmin' => "Nisi admin"
+            ]);
+        }
+    }
