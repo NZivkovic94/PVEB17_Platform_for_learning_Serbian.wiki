@@ -5,8 +5,8 @@
 * ~Create Professor~ :white_check_mark: 
 * ~Create Student~ :white_check_mark: 
 * View lessons from database for user
-* ~Create lessons as Admin
-* ~Create lessons as Professor
+* ~Create lessons as Admin~
+* ~Create lessons as Professor~
 * Create lessons as Student
 * Password double check
 * Read response and tell user (email already exists, wrong password or username etc.)
