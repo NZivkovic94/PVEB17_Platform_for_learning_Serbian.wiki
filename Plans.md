@@ -13,7 +13,7 @@
 
 🐛 **Bugs**
 
-*After refreshing AdminDashboard or ProfessorMainPage, pages are not accessible anymore
+* After refreshing AdminDashboard or ProfessorMainPage, pages are not accessible anymore
 
 * ~Should check access token every time something is deleted/created in Laravel controller~ :white_check_mark:
 Fixed by djolf94 and NZivkovic94
